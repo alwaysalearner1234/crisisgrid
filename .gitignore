@@ -1,0 +1,26 @@
+node_modules/
+.env
+dist/
+.next/
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+.pytest_cache/
+*.tsbuildinfo
+db/*.db
+db/*.db-wal
+db/*.db-shm
+db/backups/
+
+Claude outputs/
+.claude/settings.local.json
+*.log
+
+# Environment files with real secrets (import into Vercel by hand)
+vercel.env
+.env.*
+!.env.example
+.next-build/
+test-results/
+playwright-report/
